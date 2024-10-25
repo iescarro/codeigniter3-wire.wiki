@@ -1,0 +1,1 @@
+Please check StimulusJS for more details, https://stimulus.hotwired.dev/handbook/introduction
